@@ -95,13 +95,11 @@ The first query was:
 SELECT DISTINCT area_name
 FROM fishdb.data_source_58241;
 ```
+<img width="1470" height="956" alt="image" src="https://github.com/user-attachments/assets/47f83b26-dbb1-44d7-96d8-bdaa0aae2eba" />
 
 It returned `Fiji`, `Pacific, Western Central`, and `NULL`. This showed
 that the table contained the Fiji EEZ data, the Pacific high-seas data,
 and the Global high-seas data.
-
-**Screenshot:** Add the screenshot of the distinct `area_name` results
-here.
 
 ### 4.2 Fiji's catch in the Pacific, Western Central high seas
 
@@ -109,8 +107,8 @@ This query calculated Fiji's yearly landed value in the Pacific, Western
 Central high-seas area, from 2001 onwards. It filtered for Fiji and
 grouped the results by year.
 
-**Screenshot:** Add the screenshot of the Pacific, Western Central query
-results here.
+<img width="1470" height="956" alt="image" src="https://github.com/user-attachments/assets/86c296ab-cd18-4252-b861-19535c8fed27" />
+
 
 ### 4.3 Fiji's catch across all high-seas areas
 
@@ -118,29 +116,28 @@ The `challenge` view calculated Fiji's yearly catch value across the
 high seas. The query used the records where `area_name` was `NULL` and
 filtered for Fiji from 2001 onwards.
 
-For example, the 2001 result shown for Fiji was about **\$65.49
-million**.
 
-**Screenshot:** Add the screenshot of the `challenge` query or view
-results here.
+
+<img width="1470" height="956" alt="image" src="https://github.com/user-attachments/assets/90184d81-38a0-4a7f-93de-5afae4def432" />
+
 
 ### 4.4 Fiji's open-seas catch value
 
 This query calculated Fiji's yearly open-seas catch value from 2001
 onwards. It used `area_name IS NULL` to select the open-seas records.
 
-For 2001, the result was **\$65,491,257.47**.
 
-**Screenshot:** Add the screenshot of the open-seas query results here.
+<img width="1470" height="956" alt="image" src="https://github.com/user-attachments/assets/c1c67092-2791-4867-8d87-a8bedca16ccd" />
+
 
 ### 4.5 Fiji's EEZ catch value
 
 This query calculated the yearly value of Fiji's catch in its EEZ by
 selecting records where `area_name` contained `Fiji`.
 
-For 2001, the result was **\$62,488,719.36**.
 
-**Screenshot:** Add the screenshot of the EEZ query results here.
+<img width="1470" height="956" alt="image" src="https://github.com/user-attachments/assets/1e1e967f-896d-46a3-ba16-88f9ec454384" />
+
 
 ### 4.6 Combined Fiji EEZ and open-seas catch value
 
@@ -152,21 +149,10 @@ separately displayed values add up to \$127,979,976.83. The one-cent
 difference is because the combined query sums the original values before
 rounding, while the separate results are rounded individually.
 
-**Screenshot:** Add the screenshot of the combined query results here.
+<img width="1470" height="956" alt="image" src="https://github.com/user-attachments/assets/226b9abd-ac28-4871-becb-9630b768d0f6" />
 
-### 4.7 Mackerel catch view
 
-I created the `MackerelsCatch` view to keep the mackerel records from
-2015 onwards. It included the year, fishing area, country, and total
-catch weight.
-
-The view was created successfully and appeared in Athena with the
-columns `year`, `wherecaught`, `country`, and `totalweight`.
-
-**Screenshot:** Add the screenshot showing the successful view creation
-or the view columns here.
-
-### 4.8 Mackerel catch by country and year
+### 4.7 Mackerel catch by country and year
 
 This query used the `MackerelsCatch` view to show the maximum catch
 weight for each country and year, sorted by year and weight.
@@ -175,15 +161,17 @@ In the 2015 results, some of the highest values shown were: - USA:
 859.53 tonnes - Fiji: 601.87 tonnes - Indonesia: 128.20 tonnes - Viet
 Nam: 88.42 tonnes - Japan: 86.41 tonnes
 
-**Screenshot:** Add the screenshot of the yearly country results here.
+<img width="1470" height="956" alt="image" src="https://github.com/user-attachments/assets/3428f903-cd5f-46a4-9009-ba1b5e7b18b0" />
 
-### 4.9 China's mackerel catch
+
+### 4.8 China's mackerel catch
 
 The final query filtered the `MackerelsCatch` view to show only China's
 records. It ran successfully and showed China's catches in different
 years and areas, including `Pacific, Western Central` and `Fiji`.
 
-**Screenshot:** Add the screenshot of China's query results here.
+<img width="1470" height="956" alt="image" src="https://github.com/user-attachments/assets/8c7cf3c1-fc6f-4e9a-9e79-c679cef24b71" />
+
 
 ## 5. Conclusion
 
